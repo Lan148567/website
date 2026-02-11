@@ -1,0 +1,4 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+figma.site	TRUE	/	FALSE	1999999999	__cf_bm	CkHC9RAr0LQcAJSFAxzVsYuX8OZ59O3cSsX.R33hOFs-1770823559.0157444-1.0.1.1-4wAuR8Ai4kcEfR9YcRRU6AC7ueJffpdRm6Ft8T0UT08N4QOk0DjhLTqfP36RHTRfp_vM2t5923CfumCuhW7gmv70nGuGo_mVpJMijOR1RClW3_SpM_4fyp6WShLfK76g
+
